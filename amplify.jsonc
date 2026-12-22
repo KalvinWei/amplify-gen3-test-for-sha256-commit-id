@@ -1,0 +1,12 @@
+{
+  "name": "gen3-sha256-test",
+  "env": {
+    "production": {},
+    "preview": {}
+  },
+  "deploy": {
+    "install": "echo \"no install\"",
+    "build": "echo \"static site\"",
+    "output_directory": "."
+  }
+}
